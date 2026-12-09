@@ -19,24 +19,36 @@ To design and develop a simple calculator using HTML, CSS, and JavaScript to per
 
 ## PROGRAM
 git init
+
 git add .
+
 git commit -m "Calculator project"
+
 git branch -M main
+
 git remote add origin https://github.com/rakeshjkr55-pixel/calculator.git
+
 git push -u origin main
 
 git add .
+
 git commit -m "Update calculator project"
+
 git push origin main
+
 
 
 <!DOCTYPE html>
 <html>
+    
 <head>
+    
     <title>Student Marks Calculator</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
+    
     <div class="container">
         <h1>Student Marks Calculator</h1>
 
@@ -52,11 +64,14 @@ git push origin main
 
     <script src="script.js"></script>
 </body>
+
 </html>
 
 
 
+
 body {
+
     font-family: Arial;
     background: linear-gradient(120deg, #2193b0, #6dd5ed);
     display: flex;
@@ -66,6 +81,7 @@ body {
 }
 
 .container {
+
     background: white;
     padding: 30px;
     border-radius: 15px;
@@ -74,6 +90,7 @@ body {
 }
 
 input {
+
     width: 90%;
     padding: 12px;
     margin: 8px;
@@ -82,6 +99,7 @@ input {
 }
 
 button {
+
     background: #2193b0;
     color: white;
     padding: 12px 25px;
@@ -91,15 +109,19 @@ button {
 }
 
 button:hover {
+
     background: #176b80;
 }
 
+
 h3 {
+
     color: #176b80;
 }
 
 
 function calculate() {
+
     let name = document.getElementById("name").value;
     let m1 = Number(document.getElementById("m1").value);
     let m2 = Number(document.getElementById("m2").value);
